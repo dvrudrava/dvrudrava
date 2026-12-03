@@ -1,10 +1,10 @@
 # Rudrava Ghosal
 
-Low-level is home. I build operating systems, browsers, emulators, and
-graphics — usually in Rust, with C/C++ when the project needs it.
+Low-level developer. Rust is my primary language. I care about performance,
+correctness, and understanding how software works close to the machine.
 
-AI is the other half of what I build: infrastructure and tooling around
-models, not prompt-layer demos.
+I enjoy working with AI and exploring how it fits into systems and low-level
+development.
 
-Recent work: [linux-svg](https://github.com/dvrudrava/linux-svg), a real
-Linux 2.6.34 machine in a single 2.76 MiB SVG.
+Recent work: [linux-svg](https://github.com/dvrudrava/linux-svg), a real Linux
+2.6.34 machine in a single 2.76 MiB SVG.
