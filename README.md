@@ -1,26 +1,10 @@
 # Rudrava Ghosal
 
-I build systems software, mostly in Rust. Rust is my default. Low-level is
-home: kernels, emulators, compilers, and the boundary where code meets the
-machine.
+Low-level is home. I build operating systems, browsers, emulators, and
+graphics — usually in Rust, with C/C++ when the project needs it.
 
-AI is the other area I care about most — not prompt tricks, but the
-infrastructure, tooling, and evaluation around models that make them useful
-under real constraints.
+AI is the other half of what I build: infrastructure and tooling around
+models, not prompt-layer demos.
 
-## Selected work
-
-**[linux-svg](https://github.com/dvrudrava/linux-svg)**
-A real Linux 2.6.34 machine booting inside a single 2.76 MiB SVG file.
-Direct kernel + initramfs boot, v86, no ISO, no network.
-
-## Focus
-
-- Systems programming in Rust
-- Emulation, kernels, and low-level debugging
-- AI infrastructure and developer tooling
-- Small, self-contained software with unusual constraints
-
-## Elsewhere
-
-GitHub: [@dvrudrava](https://github.com/dvrudrava)
+Recent work: [linux-svg](https://github.com/dvrudrava/linux-svg), a real
+Linux 2.6.34 machine in a single 2.76 MiB SVG.
