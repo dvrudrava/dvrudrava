@@ -1,4 +1,4 @@
-# Rudrava Ghoshal
+# Rudrava Ghosal
 
 I build systems software, mostly in Rust. Rust is my default. Low-level is
 home: kernels, emulators, compilers, and the boundary where code meets the
