@@ -1,16 +1,26 @@
-## Hi there 👋
+# Rudrava Ghoshal
 
-<!--
-**dvrudrava/dvrudrava** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build systems software, mostly in Rust. Rust is my default. Low-level is
+home: kernels, emulators, compilers, and the boundary where code meets the
+machine.
 
-Here are some ideas to get you started:
+AI is the other area I care about most — not prompt tricks, but the
+infrastructure, tooling, and evaluation around models that make them useful
+under real constraints.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+**[linux-svg](https://github.com/dvrudrava/linux-svg)**
+A real Linux 2.6.34 machine booting inside a single 2.76 MiB SVG file.
+Direct kernel + initramfs boot, v86, no ISO, no network.
+
+## Focus
+
+- Systems programming in Rust
+- Emulation, kernels, and low-level debugging
+- AI infrastructure and developer tooling
+- Small, self-contained software with unusual constraints
+
+## Elsewhere
+
+GitHub: [@dvrudrava](https://github.com/dvrudrava)
